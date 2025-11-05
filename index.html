@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orientación Vocacional - Colegio Antofagasta</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Guía de orientación vocacional del Colegio Antofagasta. Explora carreras, recursos y comunícate con el equipo de orientación.">
+  <meta name="keywords" content="orientación vocacional, carreras, educación, Colegio Antofagasta, estudiantes">
+  <meta name="author" content="Colegio Antofagasta">
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="all.min.css">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <div class="logo">
+      <i class="fa-solid fa-graduation-cap"></i>
+      <div class="logo-text">
+        <h1>Colegio Antofagasta</h1>
+        <p>Proyecto de Orientación Vocacional</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#inicio"><i class="fa-solid fa-house"></i> Inicio</a>
+      <a href="#catalogo"><i class="fa-solid fa-book"></i> Catálogo</a>
+      <a href="#recursos"><i class="fa-solid fa-link"></i> Recursos</a>
+      <a href="#test"><i class="fa-solid fa-envelope"></i> Test vocacional</a>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+    <div class="banner">
+      <img src="img/baner.png" alt="Banner Orientación Vocacional">
+    </div>
+
+    <section id="inicio" class="inicio-section">
+      <div class="inicio-texto">
+          <h2>Encuentra tu camino — Orientación Vocacional</h2>
+          <p>Este sitio es una guía para los estudiantes del Colegio Antofagasta que están eligiendo su proyecto de grado y futuras carreras. Explora las áreas, revisa los recursos y comunícate con el equipo de orientación.</p>
+          <a href="#catalogo" class="btn">Ver Catálogo</a>
+      </div>
+      <div class="inicio-imagen">
+          <img src="img/escudo.jpg" alt="Escudo Colegio Antofagasta">
+      </div>
+    </section>
+
+
+    <section id="catalogo">
+      <h3>Catálogo de áreas y carreras</h3>
+      <div class="catalogo">
+        <div class="area">
+          <h4>Ciencias y Tecnología</h4>
+          <p>Ingeniería, Medicina, Ciencias Exactas.</p>
+        </div>
+        <div class="area">
+          <h4>Humanidades y Educación</h4>
+          <p>Docencia, Derecho, Psicología, Comunicación.</p>
+        </div>
+        <div class="area">
+          <h4>Artes y Diseño</h4>
+          <p>Diseño gráfico, Bellas Artes, Producción audiovisual.</p>
+        </div>
+        <div class="area">
+          <h4>Administración y Economía</h4>
+          <p>Negocios, Contabilidad, Finanzas y Emprendimiento.</p>
+        </div>
+        <div class="area">
+            <h4>Salud y Bienestar</h4>
+            <p>Enfermería, Nutrición, Psicología Clínica y Fisioterapia.</p>
+        </div>
+        <div class="area">
+            <h4>Deportes y Recreación</h4>
+            <p>Entrenamiento, Educación Física, Gestión Deportiva y Actividades al Aire Libre.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="recursos">
+      <h3>Recursos útiles</h3>
+      <ul>
+        <li>
+          <a href="docs/guia-universidades.pdf" target="_blank" rel="noopener noreferrer">
+            📘 Guía de universidades y requisitos de admisión
+          </a>
+        </li>
+        <li>
+          <a href="docs/fechas-postulaciones.pdf" target="_blank" rel="noopener noreferrer">
+            🗓️ Fechas importantes para postulaciones y becas
+          </a>
+        </li>
+        <li>
+          <a href="docs/tests-orientacion.pdf" target="_blank" rel="noopener noreferrer">
+            🧭 Tests de orientación y enlaces informativos
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="test">
+      <h3>Test Vocacional</h3>
+
+      <!-- Ciencias y Tecnología -->
+      <div class="pregunta">
+        <p>Me gustan las matemáticas, la ciencia y la tecnología.</p>
+        <div class="opciones" data-area="ct" data-pregunta="1">
+          <button type="button" value="2" onclick="seleccionar(this)">Sí</button>
+          <button type="button" value="1" onclick="seleccionar(this)">A veces</button>
+          <button type="button" value="0" onclick="seleccionar(this)">No</button>
+        </div>
+      </div>
+
+      <!-- Humanidades y Educación -->
+      <div class="pregunta">
+        <p>Me interesa comprender a las personas y la sociedad.</p>
+        <div class="opciones" data-area="hu" data-pregunta="1">
+          <button type="button" value="2" onclick="seleccionar(this)">Sí</button>
+          <button type="button" value="1" onclick="seleccionar(this)">A veces</button>
+          <button type="button" value="0" onclick="seleccionar(this)">No</button>
+        </div>
+      </div>
+
+      <!-- Artes y Diseño -->
+      <div class="pregunta">
+        <p>Disfruto crear arte, música o diseño visual.</p>
+        <div class="opciones" data-area="ar" data-pregunta="1">
+          <button type="button" value="2" onclick="seleccionar(this)">Sí</button>
+          <button type="button" value="1" onclick="seleccionar(this)">A veces</button>
+          <button type="button" value="0" onclick="seleccionar(this)">No</button>
+        </div>
+      </div>
+
+      <!-- Administración y Economía -->
+      <div class="pregunta">
+        <p>Me interesa la gestión, los negocios y la planificación.</p>
+        <div class="opciones" data-area="ad" data-pregunta="1">
+          <button type="button" value="2" onclick="seleccionar(this)">Sí</button>
+          <button type="button" value="1" onclick="seleccionar(this)">A veces</button>
+          <button type="button" value="0" onclick="seleccionar(this)">No</button>
+        </div>
+      </div>
+
+      <!-- Salud y Bienestar -->
+      <div class="pregunta">
+        <p>Me interesa cuidar la salud y el bienestar de las personas.</p>
+        <div class="opciones" data-area="sa" data-pregunta="1">
+          <button type="button" value="2" onclick="seleccionar(this)">Sí</button>
+          <button type="button" value="1" onclick="seleccionar(this)">A veces</button>
+          <button type="button" value="0" onclick="seleccionar(this)">No</button>
+        </div>
+      </div>
+
+      <!-- Deportes y Recreación -->
+      <div class="pregunta">
+        <p>Me gusta practicar deportes o actividades al aire libre.</p>
+        <div class="opciones" data-area="de" data-pregunta="1">
+          <button type="button" value="2" onclick="seleccionar(this)">Sí</button>
+          <button type="button" value="1" onclick="seleccionar(this)">A veces</button>
+          <button type="button" value="0" onclick="seleccionar(this)">No</button>
+        </div>
+      </div>
+
+      <button class="btn" onclick="calcularResultado()">Ver Resultado</button>
+      <p id="resultado" style="margin-top: 15px; font-weight: bold;"></p>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    © 2025 Colegio Antofagasta — Programa de Orientación Vocacional | Proyecto de Grado Estudiantil
+  </footer>
+
+  <!-- Script del formulario -->
+  <script>
+    let respuestas = {
+      ct: [null],
+      hu: [null],
+      ar: [null],
+      ad: [null],
+      sa: [null],
+      de: [null]
+    };
+
+    function seleccionar(btn) {
+      const contenedor = btn.parentElement;
+      const area = contenedor.getAttribute("data-area");
+      respuestas[area][0] = parseInt(btn.value);
+
+      [...contenedor.children].forEach(b => b.classList.remove("seleccionado"));
+      btn.classList.add("seleccionado");
+    }
+
+    function calcularResultado() {
+      let puntajes = {};
+      for (let area in respuestas) {
+        puntajes[area] = respuestas[area].reduce((a,b)=>a+b,0);
+      }
+
+      let mayor = Math.max(...Object.values(puntajes));
+      let area = Object.keys(puntajes).find(a => puntajes[a] === mayor);
+
+      let mensaje = {
+        ct: "Ciencias y Tecnología",
+        hu: "Humanidades y Educación",
+        ar: "Artes y Diseño",
+        ad: "Administración y Economía",
+        sa: "Salud y Bienestar",
+        de: "Deportes y Recreación"
+      };
+
+      document.getElementById("resultado").textContent = 
+        "Tu área ideal es: " + mensaje[area] + " ✅";
+    }
+  </script>
+
+
+</body>
+</html>
